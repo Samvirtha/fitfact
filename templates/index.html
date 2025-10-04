@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fitness Myth Buster</title>
+</head>
+<body>
+    <h2>Fitness Claim Checker</h2>
+    <form method="POST">
+        <input type="text" name="claim" placeholder="Enter a fitness claim" required>
+        <button type="submit">Check</button>
+    </form>
+
+    {% if result %}
+        <h3>{{ result }}</h3>
+    {% endif %}
+</body>
+</html>
